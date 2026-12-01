@@ -113,4 +113,6 @@ dsize=$(wc -c < ${DTB})
 } > gr-peach-flash.bin
 ```
 
-出来上がった `gr-peach-flash.bin` をMBEDドライブに入れて、RST押せば起動するはず。なお、DAPLinkは遅いので、書き込みには数分かかります。
+出来上がった `gr-peach-flash.bin` をMBEDドライブに入れて、RST押せば起動するはず。コンソールはUSBシリアルでよくある115200bps/8bit/パリティnone。
+
+なお、DAPLinkは遅いので、書き込みには数分かかります。
