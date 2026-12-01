@@ -49,7 +49,7 @@ cp u-boot-obj/u-boot.bin ${UBOOT}
 
 u-boot.binのサイズが1,000,000バイト近かったり超えていたら失敗です。正確には 0xf0000 バイトまで。バイナリの先頭が XX F0 9F E5 になっているのを確認できればなお良し。
 
-# NetBSD
+## NetBSD
 
 NetBSDを普通にビルドする。
 シェル変数OBJ, TOOLS, RELEASEを適当に設定して、こんな感じで。
